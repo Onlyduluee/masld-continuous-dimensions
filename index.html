@@ -923,7 +923,7 @@ function renderCardiacEvidence() {
     s += `<polyline points="${line(DATA.mort_curves.H)}" fill="none" stroke="#B6481E" stroke-width="2.6"/>`;
     s += `<polyline points="${line(DATA.mort_curves.C)}" fill="none" stroke="#205B8F" stroke-width="2.6" stroke-dasharray="6,4"/>`;
     s += `<text x="${padL+10}" y="${padT+12}" font-size="11.5" font-weight="700" fill="#162831">NHANES III heart disease mortality (n = 1,216 · 138 deaths · median 25.83 yr)</text>`;
-    s += `<text x="${padL+10}" y="${padT+28}" font-size="10.5" fill="#526670">Mutually adjusted restricted cubic splines (10th–90th weighted percentiles); joint non-linearity P = 0.319</text>`;
+    s += `<text x="${padL+10}" y="${padT+28}" font-size="10.2" fill="#526670">Mutually adjusted splines (10th–90th percentiles); non-linearity P = 0.319</text>`;
     s += `<line x1="${padL}" y1="${Hh-padB}" x2="${W-padR}" y2="${Hh-padB}" stroke="#263844"/>`;
     s += `<line x1="${padL}" y1="${padT}" x2="${padL}" y2="${Hh-padB}" stroke="#263844"/>`;
     for (const t of [-2,-1,0,1,2]) s += `<text x="${fx(t)}" y="${Hh-padB+16}" text-anchor="middle" font-size="10.5" fill="#526670">${t<0?'−'+Math.abs(t):t}</text>`;
