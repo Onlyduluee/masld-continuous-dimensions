@@ -2,7 +2,7 @@
 
 **Interactive web atlas:** https://onlyduluee.github.io/masld-continuous-dimensions/
 
-Client-side interactive companion for *Continuous clinical dimensions of MASLD: divergent liver stiffness without opposing cardiac risk*.
+Client-side interactive companion for *Continuous clinical dimensions of MASLD and their associations with liver stiffness and cardiovascular outcomes: a multi-cohort study*.
 
 ## Contents
 - `index.html` — Self-contained interactive viewer (150-node phenotype atlas, frozen GAM projection sandbox and cross-cohort liver/cardiac summaries).
